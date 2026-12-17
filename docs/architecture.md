@@ -18,7 +18,7 @@ The ALU consists of three Verilog modules:
 | Z      | 9 bits | ALU result        |
 
 ## 3. Architecture
-
+![8-bit ALU Architecture](alu_architecture.png)
 The main ALU module selects the required operation based on
 the 3-bit select input.
 
