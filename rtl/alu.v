@@ -1,6 +1,4 @@
 // 8-bit ALU design
-// Code your design here
-// Code your design here
 module fullsub(input [7:0]w,input [7:0]e,input [2:0]s,output reg [8:0]r);
   integer i;
   reg b;
