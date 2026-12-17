@@ -1,4 +1,8 @@
 8-bit ALU Simulation Results
 
 Simulator: Icarus Verilog
-Status: Pending
+Total Tests: 524288
+Passed: 524288
+Failed: 0
+
+Result: ALL TESTS PASSED
