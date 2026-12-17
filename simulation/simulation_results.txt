@@ -1,0 +1,4 @@
+8-bit ALU Simulation Results
+
+Simulator: Icarus Verilog
+Status: Pending
