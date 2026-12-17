@@ -1,0 +1,18 @@
+# Compiled Verilog files
+*.vvp
+*.out
+
+# Waveform dumps
+*.vcd
+*.fst
+
+# Log files
+*.log
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
